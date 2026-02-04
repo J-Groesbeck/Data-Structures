@@ -1,0 +1,1 @@
+These are my solutions to the Assignments, Labs, and Recitation problems from the Fall 2025 Semester of Rutgers' Data Structures Course. In order to run these, you have to open them separately (i.e. you would have to open just the Gladiators folder to run that program successfully, not the Assignments folder).
